@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LearnSphere - Education & Quiz App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app-container">
+    <!-- Header -->
+    <header>
+      <h1>LearnSphere</h1>
+      <p>Free Interactive Education & Quiz Platform</p>
+      <nav>
+        <button id="nav-learn" class="active">Study Mode</button>
+        <button id="nav-quiz">Quiz Mode</button>
+      </nav>
+    </header>
+
+    <!-- Study Mode Section -->
+    <main id="learn-section" class="section active">
+      <div class="topic-selector">
+        <label for="topic-select">Choose a Topic:</label>
+        <select id="topic-select">
+          <option value="web">Web Development Basics</option>
+          <option value="science">General Science</option>
+        </select>
+      </div>
+      <div id="lessons-container" class="cards-grid"></div>
+    </main>
+
+    <!-- Quiz Mode Section -->
+    <main id="quiz-section" class="section">
+      <!-- Quiz Start Screen -->
+      <div id="quiz-start" class="card center-box">
+        <h2>Ready to test your knowledge?</h2>
+        <p>Select a category and answer the questions before the timer runs out.</p>
+        <select id="quiz-category">
+          <option value="web">Web Development Basics</option>
+          <option value="science">General Science</option>
+        </select>
+        <button id="start-quiz-btn" class="primary-btn">Start Quiz</button>
+      </div>
+
+      <!-- Active Quiz Screen -->
+      <div id="quiz-active" class="card hidden">
+        <div class="quiz-header">
+          <span id="question-progress">Question 1 of 3</span>
+          <span id="timer">Time: 15s</span>
+        </div>
+        <h2 id="question-text">Question goes here</h2>
+        <div id="options-container" class="options-grid"></div>
+        <p id="explanation-text" class="explanation hidden"></p>
+        <button id="next-btn" class="primary-btn hidden">Next Question</button>
+      </div>
+
+      <!-- Quiz Result Screen -->
+      <div id="quiz-result" class="card center-box hidden">
+        <h2>Quiz Completed!</h2>
+        <p id="score-text" class="score-display">You scored 0 / 0</p>
+        <button id="restart-btn" class="primary-btn">Retake Quiz</button>
+      </div>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
